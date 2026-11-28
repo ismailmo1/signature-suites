@@ -1,562 +1,699 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Suites | Event Venue in Bradford BD2</title>
+    <meta name="description"
+        content="A modern two-floor event venue in Bradford BD2 for weddings, parties, birthdays and private functions, hosting up to 200 guests across two halls.">
+    <meta name="theme-color" content="#2A1640">
+    <link rel="canonical" href="https://signaturesuites.co.uk/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Signature Suites">
+    <meta property="og:title" content="Signature Suites | Event Venue in Bradford BD2">
+    <meta property="og:description" content="A modern two-floor event venue in Bradford BD2 for weddings, parties, birthdays and private functions, hosting up to 200 guests across two halls.">
+    <meta property="og:url" content="https://signaturesuites.co.uk/">
+    <meta property="og:image" content="https://signaturesuites.co.uk/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The Signature Suites logo">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32.png">
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <title>Signature Suites</title>
 </head>
 
 <body class="min-h-screen">
-    <!-- ensure the nav bar is always at the top -->
-    <div class="navbar bg-signature-900 shadow-sm sticky justify-end">
-        <div class="flex-none space-x-2 m-1.5 ">
-            <button class="btn btn-square btn-ghost">
-                <a href="https://www.instagram.com/signaturesuitesbradford/">
-                    <img src="./images/instagram.png" alt="instagram" class="h-auto">
-                </a>
-            </button>
-            <button class="btn btn-square btn-ghost">
-                <a href="https://www.tiktok.com/@signaturesuites_">
-                    <img src="./images/tik-tok.png" alt="tik-tok" class="h-auto">
-                </a>
-            </button>
-            <button class="btn btn-square btn-ghost">
-                <a href="https://wa.me/447522168549">
-                    <img src="./images/whatsapp.png" alt="whatsapp" class="h-auto">
-                </a>
-            </button>
-            <button class="btn btn-square btn-ghost">
-                <a href="https://maps.app.goo.gl/YRxFG8tSZTTBrV3y8">
-                    <img src="./images/google-maps.png" alt="google-maps" class="h-auto">
-                </a>
-            </button>
-        </div>
-    </div>
-    <main class="relative flex flex-col items-center justify-center bg-signature-900 text-pink-100
-        font-sans">
-        <img src="./images/logo.png" alt="Signature Suites Logo" class="max-h-50">
-        <div class="flex items-center justify-center gap-2">
-            <span class="text-center my-2 max-w-2xl">
-                <div>Welcome to Signature Suites!</div> Located in the heart of BD2, our modern venue comfortably hosts
-                up to 250 guests across two floors, perfect for all your special occasions, including birthdays, parties
-                and private functions. Experience a stylish space, flexible layouts, and a welcoming atmosphere for
-                every event.
 
-            </span>
-
-        </div>
-        <div class="flex flex-col items-center my-4">
-            <a class="btn w-xs mb-2" href="#contact-form">Book now!</a>
-        </div>
-        <!-- Carousel -->
-        <div class="carousel w-full max-w-5xl h-[75vh] rounded-lg border border-signature-800 my-4">
-            <!-- Slide 1 -->
-            <div id="slide1" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/hall_1.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide18" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide19" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 19 -->
-            <div id="slide19" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/dance_competion_1.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide1" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide20" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 20 -->
-            <div id="slide20" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/dance_competition_2.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide19" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide2" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 2 -->
-            <div id="slide2" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/sig-nook.jpg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide20" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide3" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 14 -->
-            <div id="slide14" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/marry_me_stage.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide13" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide15" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 3 -->
-            <div id="slide3" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/sig-leaflet-2.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide2" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide4" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 4 -->
-            <div id="slide4" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/sig-sign.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide3" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide5" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 5 -->
-            <div id="slide5" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/womens_event_1.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide4" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide6" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 6 -->
-            <div id="slide6" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/outside_banners.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide5" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide7" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 7 -->
-            <div id="slide7" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/womens_event_2.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide6" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide8" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 8 -->
-            <div id="slide8" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/womens_event_3.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide7" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide9" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 9 -->
-            <div id="slide9" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/hall_3.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide8" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide10" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 10 -->
-            <div id="slide10" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/hall_4.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide9" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide11" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 11 -->
-            <div id="slide11" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/hall_5.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide10" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide12" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 12 -->
-            <div id="slide12" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/kitchen_sink.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide11" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide13" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 13 -->
-            <div id="slide13" class="carousel-item relative w-full">
-                <img src="./images/hall_pics/hall_7.jpeg" class="w-full object-contain" loading="lazy" />
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide12" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide14" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 15 (Video 1) -->
-            <div id="slide15" class="carousel-item relative w-full items-center justify-center">
-                <div class="w-full aspect-video max-h-full">
-                    <iframe allow="fullscreen" width="100%" height="100%" src="https://streamable.com/e/8lly8r"
-                        loading="lazy"></iframe>
-                </div>
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide14" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide16" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 16 (Video 2) -->
-            <div id="slide16" class="carousel-item relative w-full items-center justify-center">
-                <div class="w-full aspect-video max-h-full">
-                    <iframe allow="fullscreen" width="100%" height="100%" src="https://streamable.com/e/wnwjzu"
-                        loading="lazy"></iframe>
-                </div>
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide15" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide17" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 17 (Video 3) -->
-            <div id="slide17" class="carousel-item relative w-full items-center justify-center">
-                <div class="w-full aspect-video max-h-full">
-                    <iframe allow="fullscreen" width="100%" height="100%" src="https://streamable.com/e/pban8z"
-                        loading="lazy"></iframe>
-                </div>
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide16" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide18" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-            <!-- Slide 18 (Video 4) -->
-            <div id="slide18" class="carousel-item relative w-full items-center justify-center">
-                <div class="w-full aspect-video max-h-full">
-                    <video controls class="w-full h-full" loading="lazy">
-                        <source src="./images/hall_pics/marry_me_stage.mp4" type="video/mp4" />
-                    </video>
-                </div>
-                <div
-                    class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
-                    <a href="#slide17" class="btn btn-circle pointer-events-auto">&#10094;</a>
-                    <a href="#slide1" class="btn btn-circle pointer-events-auto">&#10095;</a>
-                </div>
-            </div>
-        </div>
-        <!-- Thumbnail Grid -->
-        <div class="grid grid-cols-6 sm:grid-cols-10 gap-2 max-w-5xl px-4 mb-4">
-            <a href="#slide1"><img src="./images/hall_pics/hall_1.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide19"><img src="./images/hall_pics/dance_competion_1.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide20"><img src="./images/hall_pics/dance_competition_2.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide2"><img src="./images/hall_pics/sig-nook.jpg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide14"><img src="./images/hall_pics/marry_me_stage.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide3"><img src="./images/hall_pics/sig-leaflet-2.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide4"><img src="./images/hall_pics/sig-sign.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide5"><img src="./images/hall_pics/womens_event_1.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide6"><img src="./images/hall_pics/outside_banners.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide7"><img src="./images/hall_pics/womens_event_2.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide8"><img src="./images/hall_pics/womens_event_3.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide9"><img src="./images/hall_pics/hall_3.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide10"><img src="./images/hall_pics/hall_4.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide11"><img src="./images/hall_pics/hall_5.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide12"><img src="./images/hall_pics/kitchen_sink.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-            <a href="#slide13"><img src="./images/hall_pics/hall_7.jpeg"
-                    class="h-16 w-full object-cover rounded cursor-pointer hover:ring-2 ring-pink-100"
-                    loading="lazy" /></a>
-
-            <a href="#slide15"
-                class="relative flex items-center justify-center h-16 w-full bg-signature-800 rounded cursor-pointer hover:ring-2 ring-pink-100">
-                <span class="text-pink-100 text-2xl">&#9654;</span>
+    <!-- Header -->
+    <header class="sticky top-0 z-30 border-b border-plum-soft bg-plum text-cream">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-3 sm:px-6">
+            <a href="#top" class="shrink-0" aria-label="Signature Suites, back to top">
+                <img src="./images/logo-sm.png" alt="Signature Suites" width="68" height="48" class="h-12 w-auto">
             </a>
-            <a href="#slide16"
-                class="relative flex items-center justify-center h-16 w-full bg-signature-800 rounded cursor-pointer hover:ring-2 ring-pink-100">
-                <span class="text-pink-100 text-2xl">&#9654;</span>
-            </a>
-            <a href="#slide17"
-                class="relative flex items-center justify-center h-16 w-full bg-signature-800 rounded cursor-pointer hover:ring-2 ring-pink-100">
-                <span class="text-pink-100 text-2xl">&#9654;</span>
-            </a>
-            <a href="#slide18"
-                class="relative flex items-center justify-center h-16 w-full bg-signature-800 rounded cursor-pointer hover:ring-2 ring-pink-100">
-                <span class="text-pink-100 text-2xl">&#9654;</span>
-            </a>
+            <nav aria-label="Main"
+                class="order-last -mx-4 flex w-[calc(100%+2rem)] gap-6 overflow-x-auto px-4 pb-1 text-[15px] md:order-none md:mx-0 md:w-auto md:gap-7 md:overflow-visible md:px-0 md:pb-0">
+                <a href="#events" class="py-1.5 whitespace-nowrap hover:text-accent">Events</a>
+                <a href="#gallery" class="py-1.5 whitespace-nowrap hover:text-accent">Gallery</a>
+                <a href="#reviews" class="py-1.5 whitespace-nowrap hover:text-accent">Reviews</a>
+                <a href="#contact" class="py-1.5 whitespace-nowrap hover:text-accent">Contact</a>
+                <a href="#faq" class="py-1.5 whitespace-nowrap hover:text-accent">FAQ</a>
+            </nav>
+            <a href="#contact"
+                class="rounded-full bg-accent px-5 py-3 text-[15px] font-semibold text-plum hover:bg-cream">Book a
+                viewing</a>
         </div>
+    </header>
 
-        <div class="divider w-3/4 self-center"></div>
-        <div id="address" class="flex flex-col items-center">
-            <p class="flex items-center gap-2">
-                <img src="./images/location.png" alt="Location Icon" class="h-5 w-5 filter invert brightness-0" />
-                Northcote Rd, Bradford BD2 4QH
-            </p>
-            <p class="flex items-center gap-2">
-                <img src="./images/telephone.png" alt="Location Icon" class="h-5 w-5 filter invert brightness-0" />
-                Contact: 07522168549
-            </p>
-        </div>
-        <div class="divider w-3/4 self-center"></div>
-        <div class="details flex flex-col items-center">
-            <p class="mb-1">120 guests</p>
-            <p class="mb-2">Suitable for all types of events, including:</p>
-            <ul class="flex flex-row flex-wrap justify-center gap-2 w-full max-w-2xl">
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Weddings
-                </li>
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Mehndis
-                </li>
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Birthday Parties
-                </li>
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Meetings
-                </li>
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Family
-                    events
-                </li>
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Fitness
-                    Classes
-                </li>
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Parties
-                </li>
-                <li class="text-center bg-signature-800 bg-opacity-10 rounded px-4 py-2">Women's
-                    only events
-                </li>
-            </ul>
-        </div>
-        <div class="divider w-3/4 self-center m-5"></div>
-        <div class="flex flex-col align-middle items-center gap-2 w-3xs my-2">
-            <img src="./images/hall_pics/blue-light.png" alt="Blue Light Card Accepted" />
-            <span class="text-sm text-center align-middle mb-1">We support Blue Light Card discounts!</span>
-        </div>
-        <div class="divider w-3/4 self-center m-5"></div>
-        <span class="text-2xl justify-start mt-5">Testimonials</span>
+    <main id="top">
 
-        <div class="flex flex-row flex-wrap justify-center items-center align-middle m-5">
-            <div class="card w-96 border shadow-xl m-3">
-                <div class="card-body">
-                    <p class="text-sm italic">"It is a beautiful hall, situated in a good environment. Not to forget the
-                        beautiful result you would get from using the hall. There are different options to pick up. The
-                        reception I got from zubair is out of the world. I would recommend to everyone. They were so
-                        loving accommodating. So happy🤗"</p>
-                    <div class="card-actions justify-end">
-                        <div class="badge badge-outline">Irawor Glory</div>
-                    </div>
+        <!-- Hero -->
+        <section class="relative overflow-hidden text-cream">
+            <img src="./images/hall_pics/womens_event_3.jpeg"
+                alt="The main hall set up with round tables, white chair covers and coloured lighting"
+                class="absolute inset-0 h-full w-full object-cover">
+            <div class="absolute inset-0 bg-plum-deep/70"></div>
+            <div
+                class="relative mx-auto flex min-h-[600px] max-w-6xl flex-col justify-center gap-6 px-4 py-20 sm:px-6 md:min-h-[680px]">
+                <img src="./images/logo-animated.svg" alt="" aria-hidden="true" class="h-auto w-44 sm:w-56">
+                <p class="eyebrow text-accent">Event venue · Bradford BD2</p>
+                <h1 class="max-w-3xl font-display text-5xl leading-[1.02] font-semibold sm:text-6xl lg:text-7xl">
+                    Weddings, parties &amp; celebrations, beautifully hosted.</h1>
+                <p class="max-w-xl text-lg leading-relaxed text-lilac-pale">A modern two-floor venue in the heart of
+                    BD2, with flexible layouts for up to 200 guests across our two halls.</p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="#contact"
+                        class="rounded-full bg-accent px-6 py-4 font-semibold text-plum hover:bg-cream">Enquire now</a>
                 </div>
             </div>
-            <div class="card w-96 border shadow-xl m-3">
-                <div class="card-body">
-                    <p class="text-sm italic">"We had our wedding reception at Signature Suites and it was perfect! The
-                        staff
-                        were so helpful and the venue looked stunning. Highly recommend!"</p>
-                    <div class="card-actions justify-end">
-                        <div class="badge badge-outline">Aisha & Ahmed</div>
-                    </div>
-                </div>
-            </div>
-            <div class="card w-96 border shadow-xl m-3">
-                <div class="card-body">
-                    <p class="text-sm italic">"The venue was perfect for our family gathering. Spacious, clean, and well
-                        maintained. Will definitely book again!"</p>
-                    <div class="card-actions justify-end">
-                        <div class="badge badge-outline">Fatima & Family</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="divider w-3/4 self-center m-5"></div>
-        <div id="contact-form" class="flex flex-col items-center">
-            <span class="text-2xl justify-start mt-5 mb-1">Contact Us</span>
-            <span class="mx-2 text-sm justify-start">Fill out the enquiry form below. Alternatively you can
-                contact us via telephone, whatsapp or across our social media.</span>
-            <form class="m-5 max-w-xl" action="https://formspree.io/f/mwpqbkyv" method="POST">
-                <label class="label">
-                    <span class="label-text text-sm">Name *</span>
-                </label>
-                <input type="text" name="name" placeholder="Your Name (required)"
-                    class="input input-bordered w-full mb-3 placeholder:text-gray-400" required>
-                <label class="label">
-                    <span class="label-text text-sm">Email</span>
-                </label>
-                <input type="email" name="email" placeholder="Your Email (optional)"
-                    class="input input-bordered w-full mb-3 placeholder:text-gray-400">
-                <label class="label">
-                    <span class="label-text text-sm">Phone *</span>
-                </label>
-                <input type="tel" name="phone" placeholder="Your Phone Number (required)"
-                    class="input input-bordered w-full mb-3 placeholder:text-gray-400" required>
-                <label class="label">
-                    <span class="label-text text-sm">Booking Date *</span>
-                </label>
-                <input type="date" name="date" class="input input-bordered w-full mb-3 text-gray-400" required>
-                <label class="label">
-                    <span class="label-text text-sm">Message</span>
-                </label>
-                <textarea name="message" placeholder="Your Message (optional)"
-                    class="textarea textarea-bordered w-full mb-3 placeholder:text-gray-400"></textarea>
-                <button type="submit" class="btn w-full">Send Message</button>
-            </form>
-        </div>
-        <div class="flex flex-row flex-wrap justify-center m-5  border border-signature-800 rounded-lg">
-            <span class="text-2xl justify-start mt-5 mb-1">FAQ</span>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">How do I book the venue?</div>
-                <div class="collapse-content text-sm">
-                    To book Signature Suites, simply get in touch with us to check availability and complete a
-                    Venue
-                    Hire Form. A refundable deposit is required to secure your date. We're happy to answer any
-                    questions
-                    before you commit.
+        </section>
 
-                    📞 Call us on 07522168549
-                    📲 Follow us on Instagram (@signaturesuitesbfd) and TikTok (@signaturesuites_)
+        <!-- At a glance -->
+        <section aria-label="At a glance" class="bg-plum text-cream">
+            <div class="mx-auto grid max-w-6xl gap-6 px-4 py-9 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+                <div class="flex flex-col gap-1 border-t border-plum-line pt-4">
+                    <span class="font-display text-4xl font-semibold text-accent">200</span>
+                    <span class="text-sm text-lilac">guests across The Arches &amp; Signature Nook</span>
+                </div>
+                <div class="flex flex-col gap-1 border-t border-plum-line pt-4">
+                    <span class="font-display text-4xl font-semibold text-accent">2 Halls</span>
+                    <span class="text-sm text-lilac">across two floors, stage &amp; kitchen</span>
+                </div>
+                <div class="flex flex-col gap-1 border-t border-plum-line pt-4">
+                    <span class="font-display text-4xl font-semibold text-accent">BD2 4QH</span>
+                    <a href="https://maps.app.goo.gl/YRxFG8tSZTTBrV3y8"
+                        class="text-sm text-lilac underline underline-offset-2 hover:text-cream">Northcote Rd, Bradford
+                        ·
+                        Directions</a>
+                </div>
+                <div class="flex flex-col gap-1 border-t border-plum-line pt-4">
+                    <span class="font-display text-4xl font-semibold text-accent">On-site parking</span>
+                    <span class="text-sm text-lilac">for you and your guests</span>
                 </div>
             </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">How much does it cost to hire the venue?
+        </section>
+
+        <!-- Events -->
+        <section id="events" class="mx-auto max-w-6xl px-4 pt-24 pb-12 sm:px-6">
+            <div class="mb-9 flex flex-wrap items-end justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                    <p class="eyebrow text-bronze">What we host</p>
+                    <h2 class="section-title">Made for every occasion</h2>
                 </div>
-                <div class="collapse-content text-sm">
-                    We offer some of the most competitive rates in and around Bradford. Our halls can be hired
-                    by
-                    the
-                    hour, and we’ll always do our best to meet your budget. Get in touch for a personalised
-                    quote.
+                <a href="#contact" class="font-semibold hover:text-plum-soft">Ask about your event →</a>
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <a href="#contact" class="group flex flex-col gap-3.5">
+                    <img src="./images/hall_pics/thumbs/marry_me_stage.jpeg" alt="Floral 'Marry me' stage backdrop"
+                        class="h-60 w-full rounded-md object-cover transition group-hover:opacity-90" loading="lazy">
+                    <span class="font-display text-[28px] font-semibold">Weddings</span>
+                </a>
+                <a href="#contact" class="group flex flex-col gap-3.5">
+                    <img src="./images/hall_pics/thumbs/hall_4.jpeg" alt="The hall with pink lighting and dressed tables"
+                        class="h-60 w-full rounded-md object-cover transition group-hover:opacity-90" loading="lazy">
+                    <span class="font-display text-[28px] font-semibold">Mehndis</span>
+                </a>
+                <a href="#contact" class="group flex flex-col gap-3.5">
+                    <img src="./images/hall_pics/thumbs/hall_1.jpeg" alt="Round tables with floral centrepieces"
+                        class="h-60 w-full rounded-md object-cover transition group-hover:opacity-90" loading="lazy">
+                    <span class="font-display text-[28px] font-semibold">Birthdays &amp; parties</span>
+                </a>
+                <a href="#contact" class="group flex flex-col gap-3.5">
+                    <img src="./images/hall_pics/thumbs/womens_event_1.jpeg" alt="Rows of covered chairs set for an event"
+                        class="h-60 w-full rounded-md object-cover transition group-hover:opacity-90" loading="lazy">
+                    <span class="font-display text-[28px] font-semibold">Women-only events</span>
+                </a>
+                <a href="#contact" class="group flex flex-col gap-3.5">
+                    <img src="./images/hall_pics/thumbs/sig-nook.jpg" alt="Signature Nook set with dining tables"
+                        class="h-60 w-full rounded-md object-cover transition group-hover:opacity-90" loading="lazy">
+                    <span class="font-display text-[28px] font-semibold">Meetings &amp; family events</span>
+                </a>
+                <a href="#contact" class="group flex flex-col gap-3.5">
+                    <img src="./images/hall_pics/thumbs/dance_competion_1.jpeg" alt="Dance competition on stage"
+                        class="h-60 w-full rounded-md object-cover transition group-hover:opacity-90" loading="lazy">
+                    <span class="font-display text-[28px] font-semibold">Fitness &amp; dance</span>
+                </a>
+            </div>
+            <div class="mt-10">
+                <a href="https://www.instagram.com/signaturesuitesbradford/" target="_blank" rel="noopener"
+                    class="flex items-center gap-2 font-semibold hover:text-plum-soft">
+                    <img src="./images/instagram.png" alt="" class="h-6 w-6">
+                    More on Instagram →
+                </a>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="mx-auto max-w-6xl px-4 pt-12 pb-24 sm:px-6">
+            <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
+                <h2 class="section-title">Take a look inside</h2>
+                <div role="group" aria-label="Filter gallery" class="flex flex-wrap gap-2" id="gallery-filters">
+                    <button type="button" data-filter="all" aria-pressed="true"
+                        class="rounded-full border border-plum px-[18px] py-2.5 text-sm hover:bg-plum/10 aria-pressed:bg-plum aria-pressed:text-cream">All</button>
+                    <button type="button" data-filter="hall" aria-pressed="false"
+                        class="rounded-full border border-plum px-[18px] py-2.5 text-sm hover:bg-plum/10 aria-pressed:bg-plum aria-pressed:text-cream">The
+                        hall</button>
+                    <button type="button" data-filter="events" aria-pressed="false"
+                        class="rounded-full border border-plum px-[18px] py-2.5 text-sm hover:bg-plum/10 aria-pressed:bg-plum aria-pressed:text-cream">Events</button>
+                    <button type="button" data-filter="videos" aria-pressed="false"
+                        class="rounded-full border border-plum px-[18px] py-2.5 text-sm hover:bg-plum/10 aria-pressed:bg-plum aria-pressed:text-cream">Videos</button>
                 </div>
             </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold"> What’s included in the venue hire?
+
+            <div id="gallery-grid"
+                class="grid grid-flow-dense auto-rows-[150px] grid-cols-2 gap-3 sm:auto-rows-[180px] md:grid-cols-4">
+                <button type="button" class="gallery-item col-span-2 row-span-2 overflow-hidden rounded-md"
+                    data-cat="hall" data-type="image" data-src="./images/hall_pics/hall_1.jpeg">
+                    <img src="./images/hall_pics/thumbs/hall_1.jpeg" alt="Round tables with floral centrepieces"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="events"
+                    data-type="image" data-src="./images/hall_pics/womens_event_3.jpeg">
+                    <img src="./images/hall_pics/thumbs/womens_event_3.jpeg" alt="Hall set for an event with coloured lighting"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item relative overflow-hidden rounded-md" data-cat="videos"
+                    data-type="video" data-src="./images/hall_pics/marry_me_stage.mp4">
+                    <img src="./images/hall_pics/marry_me_stage_poster.jpg" alt="Video: the 'Marry me' stage"
+                        class="h-full w-full object-cover" loading="lazy">
+                    <span class="absolute inset-0 flex items-center justify-center bg-plum-deep/35">
+                        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-cream">
+                            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" class="fill-plum">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                        </span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/hall_4.jpeg">
+                    <img src="./images/hall_pics/thumbs/hall_4.jpeg" alt="The hall with pink lighting"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/sig-nook.jpg">
+                    <img src="./images/hall_pics/thumbs/sig-nook.jpg" alt="Signature Nook"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/kitchen_sink.jpeg">
+                    <img src="./images/hall_pics/thumbs/kitchen_sink.jpeg" alt="Kitchen area"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item col-span-2 overflow-hidden rounded-md" data-cat="events"
+                    data-type="image" data-src="./images/hall_pics/dance_competion_1.jpeg">
+                    <img src="./images/hall_pics/thumbs/dance_competion_1.jpeg" alt="Dance competition group photo"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="events"
+                    data-type="image" data-src="./images/hall_pics/womens_event_1.jpeg">
+                    <img src="./images/hall_pics/thumbs/womens_event_1.jpeg" alt="Rows of covered chairs set for an event"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/hall_3.jpeg">
+                    <img src="./images/hall_pics/thumbs/hall_3.jpeg" alt="Staircase between the two floors"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item relative overflow-hidden rounded-md bg-plum" data-cat="videos"
+                    data-type="embed" data-src="https://streamable.com/e/8lly8r">
+                    <span class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-cream">
+                        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-cream">
+                            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" class="fill-plum">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                        </span>
+                        <span class="text-sm">Venue video 1</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-item relative overflow-hidden rounded-md bg-plum" data-cat="videos"
+                    data-type="embed" data-src="https://streamable.com/e/wnwjzu">
+                    <span class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-cream">
+                        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-cream">
+                            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" class="fill-plum">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                        </span>
+                        <span class="text-sm">Venue video 2</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-item relative overflow-hidden rounded-md bg-plum" data-cat="videos"
+                    data-type="embed" data-src="https://streamable.com/e/pban8z">
+                    <span class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-cream">
+                        <span class="flex h-14 w-14 items-center justify-center rounded-full bg-cream">
+                            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" class="fill-plum">
+                                <path d="M8 5v14l11-7z"></path>
+                            </svg>
+                        </span>
+                        <span class="text-sm">Venue video 3</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/hall_5.jpeg">
+                    <img src="./images/hall_pics/thumbs/hall_5.jpeg" alt="Kitchen appliances"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/hall_7.jpeg">
+                    <img src="./images/hall_pics/thumbs/hall_7.jpeg" alt="Hallway"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item col-span-2 overflow-hidden rounded-md" data-cat="events"
+                    data-type="image" data-src="./images/hall_pics/dance_competition_2.jpeg">
+                    <img src="./images/hall_pics/thumbs/dance_competition_2.jpeg" alt="Dance competition winners on the podium"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="events"
+                    data-type="image" data-src="./images/hall_pics/womens_event_2.jpeg">
+                    <img src="./images/hall_pics/thumbs/womens_event_2.jpeg" alt="Hall set with rows of chairs"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="events"
+                    data-type="image" data-src="./images/hall_pics/marry_me_stage.jpeg">
+                    <img src="./images/hall_pics/thumbs/marry_me_stage.jpeg" alt="Floral 'Marry me' stage backdrop"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/outside_banners.jpeg">
+                    <img src="./images/hall_pics/thumbs/outside_banners.jpeg"
+                        alt="Outside the building with Signature Suites banners"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+                <button type="button" class="gallery-item overflow-hidden rounded-md" data-cat="hall" data-type="image"
+                    data-src="./images/hall_pics/sig-sign.jpeg">
+                    <img src="./images/hall_pics/thumbs/sig-sign.jpeg" alt="The Signature Suites entrance sign"
+                        class="h-full w-full object-cover transition hover:scale-105" loading="lazy">
+                </button>
+            </div>
+            <p class="mt-4 text-sm text-muted">Tap any photo or video to open it full screen.</p>
+        </section>
+
+        <!-- Lightbox -->
+        <dialog id="lightbox" aria-label="Gallery viewer"
+            class="m-0 h-dvh max-h-none w-screen max-w-none bg-plum-deep/95 p-0 text-cream backdrop:bg-black/70 open:flex open:items-center open:justify-center">
+            <div id="lightbox-stage" class="flex h-full w-full items-center justify-center px-4 py-16 sm:px-20"></div>
+            <button type="button" id="lightbox-close" aria-label="Close"
+                class="absolute top-4 right-4 flex h-11 w-11 items-center justify-center rounded-full bg-cream/10 text-2xl hover:bg-cream/20">&times;</button>
+            <button type="button" id="lightbox-prev" aria-label="Previous"
+                class="absolute bottom-3 left-4 flex h-11 w-11 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2 sm:left-6 items-center justify-center rounded-full bg-cream/10 text-xl hover:bg-cream/20">&#10094;</button>
+            <button type="button" id="lightbox-next" aria-label="Next"
+                class="absolute bottom-3 right-4 flex h-11 w-11 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2 sm:right-6 items-center justify-center rounded-full bg-cream/10 text-xl hover:bg-cream/20">&#10095;</button>
+            <p id="lightbox-count" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-sm text-lilac"></p>
+        </dialog>
+
+        <!-- Reviews -->
+        <section id="reviews" class="bg-sand">
+            <div class="mx-auto max-w-6xl px-4 py-24 sm:px-6">
+                <h2 class="section-title mb-9">What our guests say</h2>
+                <div class="grid gap-6 md:grid-cols-3">
+                    <figure class="flex flex-col gap-4 rounded-lg bg-cream p-7">
+                        <blockquote class="font-display text-[22px] leading-snug">“It is a beautiful hall, situated in a
+                            good environment. Not to forget the beautiful result you would get from using the hall.
+                            There
+                            are different options to pick up. The reception I got from Zubair is out of the world. I
+                            would
+                            recommend to everyone. They were so loving and accommodating. So happy 🤗”</blockquote>
+                        <figcaption class="mt-auto text-sm font-semibold">Irawor Glory</figcaption>
+                    </figure>
+                    <figure class="flex flex-col gap-4 rounded-lg bg-cream p-7">
+                        <blockquote class="font-display text-[22px] leading-snug">“We had our wedding reception at
+                            Signature Suites and it was perfect! The staff were so helpful and the venue looked
+                            stunning.
+                            Highly recommend!”</blockquote>
+                        <figcaption class="mt-auto text-sm font-semibold">Aisha &amp; Ahmed</figcaption>
+                    </figure>
+                    <figure class="flex flex-col gap-4 rounded-lg bg-cream p-7">
+                        <blockquote class="font-display text-[22px] leading-snug">“The venue was perfect for our family
+                            gathering. Spacious, clean, and well maintained. Will definitely book again!”</blockquote>
+                        <figcaption class="mt-auto text-sm font-semibold">Fatima &amp; Family</figcaption>
+                    </figure>
                 </div>
-                <div class="collapse-content text-sm">
-                    <ul class="list-disc pl-5">
-                        <li>Access to the venue for set-up and pack-down</li>
-                        <li>Use of one or both floors (depending on your booking)</li>
-                        <li>Tables and chairs with covers</li>
-                        <li>Stage (you are welcome to decorate it)</li>
-                        <li>Kitchen area for your use</li>
-                        <li>Private parking on site</li>
-                    </ul>
+                <a href="https://search.google.com/local/reviews?placeid=ChIJc9wgyH_he0gRLXjpi2BXdFw" target="_blank"
+                    rel="noopener" class="mt-7 inline-block font-semibold hover:text-plum-soft">Read more reviews on
+                    Google →</a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="mx-auto flex max-w-6xl flex-wrap gap-12 px-4 py-24 sm:px-6">
+            <div class="flex min-w-0 flex-[1_1_460px] flex-col gap-5">
+                <h2 class="section-title">Check your date</h2>
+                <p class="leading-relaxed text-muted">Tell us about your event and we'll get back to you, usually within
+                    a day.</p>
+                <form action="https://formspree.io/f/mwpqbkyv" method="POST" class="grid gap-4 sm:grid-cols-2">
+                    <label class="flex flex-col gap-1.5 text-sm font-medium">Name *
+                        <input type="text" name="name" placeholder="Your name" autocomplete="name" class="field"
+                            required>
+                    </label>
+                    <label class="flex flex-col gap-1.5 text-sm font-medium">Phone *
+                        <input type="tel" name="phone" placeholder="07…" autocomplete="tel" class="field" required>
+                    </label>
+                    <label class="flex flex-col gap-1.5 text-sm font-medium">Event date *
+                        <input type="date" name="date" class="field" required>
+                    </label>
+                    <label class="flex flex-col gap-1.5 text-sm font-medium">Event type
+                        <input type="text" name="event_type" placeholder="Wedding, mehndi, birthday…" class="field">
+                    </label>
+                    <label class="flex flex-col gap-1.5 text-sm font-medium sm:col-span-2">Email
+                        <input type="email" name="email" placeholder="you@example.com (optional)" autocomplete="email"
+                            class="field">
+                    </label>
+                    <label class="flex flex-col gap-1.5 text-sm font-medium sm:col-span-2">Message
+                        <textarea name="message" rows="4" placeholder="Guest numbers, anything else we should know"
+                            class="field resize-y"></textarea>
+                    </label>
+                    <button type="submit"
+                        class="rounded-full bg-plum p-4 font-semibold text-cream hover:bg-plum-soft sm:col-span-2">Send
+                        enquiry</button>
+                </form>
+                <div class="flex flex-wrap items-center gap-4 rounded-lg bg-plum px-5 py-4 text-cream">
+                    <img src="./images/hall_pics/blue-light.png" alt="Blue Light Card" class="h-6 w-auto">
+                    <span class="text-sm text-lilac">Blue Light Card holders get a discount. Just mention it when you
+                        enquire.</span>
                 </div>
             </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">What is the capacity?</div>
-                <div class="collapse-content text-sm">
-                    <ul class="list-disc pl-5">
-                        <li>The Arches: Up to 100 guests</li>
-                        <li>Signature Nook: Up to 100 guests</li>
-                    </ul>
-                    Our venue is especially suitable for birthdays, baby showers, charity events, family
-                    functions,
-                    business events, graduations and fitness classes.
+
+            <div class="flex min-w-0 flex-[1_1_380px] flex-col gap-4">
+                <iframe title="Map showing Signature Suites, Northcote Rd, Bradford BD2 4QH"
+                    src="https://www.google.com/maps?q=Signature+Suites,+Northcote+Rd,+Bradford+BD2+4QH&output=embed"
+                    class="h-[300px] w-full rounded-lg border border-field" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <a href="tel:07522168549"
+                    class="flex items-center gap-3 rounded-lg border border-field px-[18px] py-4 font-semibold hover:bg-sand">
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z">
+                        </path>
+                    </svg>
+                    Call 07522 168549
+                </a>
+                <a href="https://wa.me/447522168549"
+                    class="flex items-center gap-3 rounded-lg bg-accent px-[18px] py-4 font-semibold text-plum hover:brightness-105">
+                    <img src="./images/whatsapp.png" alt="" class="h-5 w-5">
+                    Message us on WhatsApp
+                </a>
+                <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1">
+                    <span class="text-sm font-semibold">Follow us</span>
+                    <a href="https://www.instagram.com/signaturesuitesbradford/" target="_blank" rel="noopener"
+                        class="flex items-center gap-2 text-sm hover:text-plum-soft">
+                        <img src="./images/instagram.png" alt="" class="h-6 w-6">@signaturesuitesbradford
+                    </a>
+                    <a href="https://www.tiktok.com/@signaturesuites_" target="_blank" rel="noopener"
+                        class="flex items-center gap-2 text-sm hover:text-plum-soft">
+                        <img src="./images/tik-tok.png" alt="" class="h-6 w-6">@signaturesuites_
+                    </a>
                 </div>
+                <p class="text-sm text-muted">Northcote Rd, Bradford BD2 4QH · Viewings by appointment</p>
             </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">Can I view the venue before booking?</div>
-                <div class="collapse-content text-sm">
-                    Yes, we welcome all potential guests to come and see the space before booking. Just give us
-                    a
-                    call
-                    to arrange a viewing.
-                </div>
-            </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">What is your cancellation policy?
-                </div>
-                <div class="collapse-content text-sm">
-                    Cancellations must be made at least 10 days before your event. Unfortunately, no refund will
-                    be
-                    given for cancellations made within 10 days of the confirmed date.
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="border-t border-line">
+            <div class="mx-auto max-w-6xl px-4 py-24 sm:px-6">
+                <h2 class="section-title mb-8">Questions</h2>
+                <div class="grid items-start gap-x-12 md:grid-cols-2">
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">How do I book
+                            the venue?<span aria-hidden="true" class="transition group-open:rotate-45">+</span>
+                        </summary>
+                        <div class="mt-3 space-y-2 leading-relaxed text-muted">
+                            <p>To book Signature Suites, simply get in touch with us to check availability and complete
+                                a
+                                Venue Hire Form. A refundable deposit is required to secure your date. We're happy to
+                                answer any questions before you commit.</p>
+                            <p>📞 Call us on <a href="tel:07522168549" class="underline">07522168549</a></p>
+                            <p>📲 Follow us on Instagram (<a href="https://www.instagram.com/signaturesuitesbradford/"
+                                    class="underline">@signaturesuitesbradford</a>) and TikTok (<a
+                                    href="https://www.tiktok.com/@signaturesuites_"
+                                    class="underline">@signaturesuites_</a>)</p>
+                        </div>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">How much does
+                            it cost to hire the venue?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <p class="mt-3 leading-relaxed text-muted">We offer some of the most competitive rates in and
+                            around Bradford. Our halls can be hired by the hour, and we’ll always do our best to meet
+                            your
+                            budget. Get in touch for a personalised quote.</p>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">What’s
+                            included in the venue hire?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <ul class="mt-3 list-disc space-y-1 pl-5 leading-relaxed text-muted">
+                            <li>Access to the venue for set-up and pack-down</li>
+                            <li>Use of one or both floors (depending on your booking)</li>
+                            <li>Tables and chairs with covers</li>
+                            <li>Stage (you are welcome to decorate it)</li>
+                            <li>Kitchen area for your use</li>
+                            <li>Private parking on site</li>
+                        </ul>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">What is the
+                            capacity?<span aria-hidden="true" class="transition group-open:rotate-45">+</span></summary>
+                        <div class="mt-3 space-y-2 leading-relaxed text-muted">
+                            <ul class="list-disc space-y-1 pl-5">
+                                <li>The Arches: Up to 100 guests</li>
+                                <li>Signature Nook: Up to 100 guests</li>
+                            </ul>
+                            <p>Our venue is especially suitable for birthdays, baby showers, charity events, family
+                                functions, business events, graduations and fitness classes.</p>
+                        </div>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">Can I view
+                            the
+                            venue before booking?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <p class="mt-3 leading-relaxed text-muted">Yes, we welcome all potential guests to come and see
+                            the
+                            space before booking. Just give us a call to arrange a viewing.</p>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">What is your
+                            cancellation policy?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <p class="mt-3 leading-relaxed text-muted">Cancellations must be made at least 10 days before
+                            your
+                            event. Unfortunately, no refund will be given for cancellations made within 10 days of the
+                            confirmed date.</p>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">Can I bring
+                            my
+                            own food or catering?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <p class="mt-3 leading-relaxed text-muted">Yes. We do not provide catering, so you are free to
+                            bring
+                            your own food or hire external caterers.</p>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">Are there any
+                            restrictions on what we can do at the venue?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <div class="mt-3 space-y-2 leading-relaxed text-muted">
+                            <p>Yes, to ensure everyone’s safety and comfort:</p>
+                            <ul class="list-disc space-y-1 pl-5">
+                                <li>No smoking inside or on-site</li>
+                                <li>No illegal, dangerous, or inappropriate activities</li>
+                                <li>Children must be supervised at all times</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">Is there
+                            parking available?<span aria-hidden="true" class="transition group-open:rotate-45">+</span>
+                        </summary>
+                        <p class="mt-3 leading-relaxed text-muted">Yes, we have private on-site parking for you and your
+                            guests.</p>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">Do you
+                            provide
+                            decoration or set-up services?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <p class="mt-3 leading-relaxed text-muted">We do not provide complete decoration services but
+                            can
+                            provide table accessories, chair and table covers. Hirers are welcome to decorate the stage
+                            and
+                            tables as you wish. Access for set-up and pack-down can be discussed when booking.</p>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">Do I need any
+                            licences or insurance for my event?<span aria-hidden="true"
+                                class="transition group-open:rotate-45">+</span></summary>
+                        <p class="mt-3 leading-relaxed text-muted">You may need to arrange your own licences for certain
+                            types of entertainment or music. Additionally, insurance must be secured by yourselves for
+                            any
+                            entertainment such as bouncy castles &amp; food stations. It is your responsibility to check
+                            this based on the nature of your event.</p>
+                    </details>
+
+                    <details class="group border-b border-line py-5">
+                        <summary class="flex cursor-pointer list-none justify-between gap-4 font-semibold">Do you offer
+                            any
+                            discounts?<span aria-hidden="true" class="transition group-open:rotate-45">+</span>
+                        </summary>
+                        <p class="mt-3 leading-relaxed text-muted">Yes, we support Blue Light Card discounts. Just
+                            mention
+                            your card when you get in touch.</p>
+                    </details>
 
                 </div>
             </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">
-                    Can I bring my own food or catering?
-
-                </div>
-                <div class="collapse-content text-sm">
-                    Yes. We do not provide catering, so you are free to bring your own food or hire external
-                    caterers.
-
-                </div>
-            </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">
-                    Are there any restrictions on what we can do at the venue?
-
-                </div>
-                <div class="collapse-content text-sm">
-                    Yes, to ensure everyone’s safety and comfort:
-                    <ul class="list-disc pl-5">
-                        <li>No smoking inside or on-site</li>
-                        <li>No illegal, dangerous, or inappropriate activities</li>
-                        <li>Children must be supervised at all times</li>
-                    </ul>
-                </div>
-            </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">
-                    Is there parking available?
-                </div>
-                <div class="collapse-content text-sm">
-                    Yes, we have private on-site parking for you and your guests.
-                </div>
-            </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">
-                    Do you provide decoration or set-up services?
-                </div>
-                <div class="collapse-content text-sm">
-                    We do not provide complete decoration services but can provide table accessories, chair and
-                    table
-                    covers. Hirers are welcome to decorate the stage and tables as you wish. Access for set-up
-                    and
-                    pack-down can be discussed when booking.
-
-                </div>
-            </div>
-            <div tabindex="0" class="collapse collapse-arrow ">
-                <div class="collapse-title font-semibold">
-                    Do I need any licences or insurance for my event?
-                </div>
-                <div class="collapse-content text-sm">
-                    You may need to arrange your own licences for certain types of entertainment or music.
-                    Additionally,
-                    insurance must be secured by yourselves for any entertainment such as bouncy castles & food
-                    stations. It is your responsibility to check this based on the nature of your event.
-                </div>
-            </div>
-        </div>
-        <div class="divider w-3/4 self-center"></div>
+        </section>
     </main>
 
+    <!-- Footer -->
+    <footer class="bg-plum text-lilac">
+        <div class="mx-auto grid max-w-6xl gap-8 px-4 py-14 text-sm leading-7 sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
+            <img src="./images/logo-sm.png" alt="Signature Suites" width="103" height="72" class="h-[72px] w-auto justify-self-start" loading="lazy">
+            <div class="flex flex-col">
+                <strong class="text-cream">Visit</strong>
+                <span>Northcote Rd<br>Bradford BD2 4QH</span>
+                <a href="https://maps.app.goo.gl/YRxFG8tSZTTBrV3y8"
+                    class="underline underline-offset-2 hover:text-cream">Get
+                    directions</a>
+            </div>
+            <div class="flex flex-col">
+                <strong class="text-cream">Contact</strong>
+                <a href="tel:07522168549" class="hover:text-cream">07522 168549</a>
+                <a href="https://wa.me/447522168549" class="hover:text-cream">WhatsApp</a>
+                <a href="#contact" class="hover:text-cream">Enquiry form</a>
+            </div>
+            <div class="flex flex-col gap-2">
+                <strong class="text-cream">Follow us</strong>
+                <div class="flex gap-3">
+                    <a href="https://www.instagram.com/signaturesuitesbradford/" target="_blank" rel="noopener"
+                        aria-label="Instagram" class="rounded-full bg-cream/10 p-2 hover:bg-cream/20">
+                        <img src="./images/instagram.png" alt="" class="h-6 w-6">
+                    </a>
+                    <a href="https://www.tiktok.com/@signaturesuites_" target="_blank" rel="noopener"
+                        aria-label="TikTok" class="rounded-full bg-cream p-2 hover:bg-lilac">
+                        <img src="./images/tik-tok.png" alt="" class="h-6 w-6">
+                    </a>
+                    <a href="https://wa.me/447522168549" aria-label="WhatsApp"
+                        class="rounded-full bg-cream/10 p-2 hover:bg-cream/20">
+                        <img src="./images/whatsapp.png" alt="" class="h-6 w-6">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-plum-soft">
+            <p class="mx-auto max-w-6xl px-4 py-5 text-xs sm:px-6">© <span id="year">2026</span> Signature Suites,
+                Bradford</p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const grid = document.getElementById('gallery-grid');
+            const items = Array.from(grid.querySelectorAll('.gallery-item'));
+            const filters = document.querySelectorAll('#gallery-filters button');
+            const dialog = document.getElementById('lightbox');
+            const stage = document.getElementById('lightbox-stage');
+            const count = document.getElementById('lightbox-count');
+            let visible = items;
+            let current = 0;
+
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            filters.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const f = btn.dataset.filter;
+                    filters.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+                    items.forEach(function (it) { it.hidden = !(f === 'all' || it.dataset.cat === f); });
+                    visible = items.filter(function (it) { return !it.hidden; });
+                });
+            });
+
+            function render() {
+                const it = visible[current];
+                const alt = (it.querySelector('img') || {}).alt || '';
+                stage.innerHTML = '';
+                let el;
+                if (it.dataset.type === 'image') {
+                    el = document.createElement('img');
+                    el.src = it.dataset.src;
+                    el.alt = alt;
+                    el.className = 'max-h-full max-w-full rounded-md object-contain';
+                } else if (it.dataset.type === 'video') {
+                    el = document.createElement('video');
+                    el.src = it.dataset.src;
+                    el.controls = true;
+                    el.autoplay = true;
+                    el.playsInline = true;
+                    el.className = 'max-h-full max-w-full rounded-md';
+                } else {
+                    el = document.createElement('iframe');
+                    el.src = it.dataset.src;
+                    el.title = 'Venue video';
+                    el.allow = 'fullscreen; autoplay';
+                    el.className = 'aspect-video w-full max-w-5xl rounded-md';
+                }
+                stage.appendChild(el);
+                count.textContent = (current + 1) + ' / ' + visible.length;
+            }
+
+            function go(step) {
+                current = (current + step + visible.length) % visible.length;
+                render();
+            }
+
+            items.forEach(function (it) {
+                it.addEventListener('click', function () {
+                    current = visible.indexOf(it);
+                    render();
+                    document.documentElement.style.overflow = 'hidden';
+                    dialog.showModal();
+                });
+            });
+
+            document.getElementById('lightbox-prev').addEventListener('click', function () { go(-1); });
+            document.getElementById('lightbox-next').addEventListener('click', function () { go(1); });
+            document.getElementById('lightbox-close').addEventListener('click', function () { dialog.close(); });
+            dialog.addEventListener('close', function () {
+                stage.innerHTML = '';
+                document.documentElement.style.overflow = '';
+            });
+            dialog.addEventListener('click', function (e) {
+                if (e.target === dialog || e.target === stage) dialog.close();
+            });
+            dialog.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowLeft') go(-1);
+                if (e.key === 'ArrowRight') go(1);
+            });
+
+            let startX = null;
+            stage.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+            stage.addEventListener('touchend', function (e) {
+                if (startX === null) return;
+                const dx = e.changedTouches[0].clientX - startX;
+                if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+                startX = null;
+            });
+        })();
+    </script>
 </body>
 
 </html>
