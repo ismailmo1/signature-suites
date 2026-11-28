@@ -13,6 +13,7 @@
   --color-muted: #5E4A6E;
   --color-line: #E2D6C6;
   --color-field: #C9B8D6;
+  --color-field-strong: #8F7AA5;
   --color-bronze: #7A5A3A;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Cormorant Garamond", ui-serif, Georgia, serif;
@@ -44,7 +45,7 @@
   }
 
   .field {
-    @apply w-full rounded-md border border-field bg-white px-3.5 py-3 font-normal text-plum placeholder:text-muted/60 focus:border-plum-soft focus:outline-2 focus:outline-plum-soft/30;
+    @apply w-full rounded-md border border-field-strong bg-white px-3.5 py-3 font-normal text-plum placeholder:text-muted/80 focus:border-plum-soft focus:outline-2 focus:outline-plum-soft/30;
   }
 
   .gallery-item[hidden] {
