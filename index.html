@@ -29,6 +29,35 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <style>
+        /* Hero headline word rotator. Hidden until JS takes over so "All Events." never flashes first. */
+        .js .rotator:not(.is-ready) {
+            visibility: hidden;
+        }
+
+        .rotator.is-animating {
+            animation: rotator-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+        }
+
+        @keyframes rotator-in {
+            from {
+                opacity: 0;
+                transform: translateY(0.35em);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .rotator.is-animating {
+                animation: none;
+            }
+        }
+    </style>
 </head>
 
 <body class="min-h-screen">
@@ -66,10 +95,11 @@
                 <img src="./images/logo-animated.svg" alt="" aria-hidden="true" class="h-auto w-44 sm:w-56">
                 <p class="eyebrow text-accent">Event venue · Bradford BD2</p>
                 <h1 class="max-w-3xl font-display text-5xl leading-[1.02] font-semibold sm:text-6xl lg:text-7xl">
-                    Venue Hire for all Celebrations.</h1>
-                <p class="max-w-xl text-lg leading-relaxed text-lilac-pale">Perfect for Birthdays, Weddings, Mehndis,
-                    Dholkis, Nikahs, Engagements, Qawalis and Charity Events.
-                    2 floors venue in BD2, 200 guests across both halls.</p>
+                    <span class="sr-only">Venue Hire for All Events.</span>
+                    <span aria-hidden="true">Venue Hire for
+                        <span id="hero-rotator" class="rotator block text-accent">All Events.</span>
+                    </span>
+                </h1>
                 <div class="flex flex-wrap gap-3">
                     <a href="#contact"
                         class="rounded-full bg-accent px-6 py-4 font-semibold text-plum hover:bg-cream">Enquire now</a>
@@ -597,6 +627,36 @@
     </footer>
 
     <script>
+        // Hero headline: loop forever through the event types, ending each pass on "All Events."
+        (function () {
+            const el = document.getElementById('hero-rotator');
+            if (!el) return;
+            const words = ['Birthdays', 'Weddings', 'Mehndis', 'Dholkis', 'Nikahs', 'Engagements', 'Qawalis', 'Charity Events'];
+            const final = 'All Events';
+            const STEP_MS = 1100;     // time each word is shown
+            const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            const show = (word) => {
+                el.textContent = word + '.';
+                el.classList.remove('is-animating');
+                void el.offsetWidth; // restart the CSS animation
+                el.classList.add('is-animating');
+            };
+
+            if (reduced) { el.textContent = final + '.'; el.classList.add('is-ready'); return; }
+
+            const sequence = [...words, final]; // one pass, repeated forever
+
+            let i = 0;
+            const next = () => {
+                show(sequence[i]);
+                el.classList.add('is-ready');
+                i = (i + 1) % sequence.length;
+                setTimeout(next, STEP_MS);
+            };
+            next();
+        })();
+
         (function () {
             const grid = document.getElementById('gallery-grid');
             const items = Array.from(grid.querySelectorAll('.gallery-item'));
